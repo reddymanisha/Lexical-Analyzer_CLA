@@ -1,0 +1,17 @@
+{
+    "editor.inlayHints.enabled": "off",
+    "editor.quickSuggestions": {
+        "other": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": false,
+    "editor.suggest.selectionMode": "never",
+    "editor.inlineSuggest.triggerCommandOnProviderChange": false,
+    "editor.inlineSuggest.enabled": false,
+    "editor.inlineSuggest.syntaxHighlightingEnabled": false,
+    "editor.acceptSuggestionOnEnter": "off",
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "random": "c"
+    }
+}
